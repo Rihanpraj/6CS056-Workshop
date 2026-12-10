@@ -1,7 +1,10 @@
 <?php
 
+use App\Http\Controllers\StudentController;
+use App\Http\Controllers\CourseController;
 use Illuminate\Support\Facades\Route;
 
-Route::view('/', 'home');
-Route::view('/students', 'students');
-Route::view('/courses', 'courses');
+Route::view('/', 'welcome');
+
+Route::resource('students', StudentController::class);
+Route::resource('courses', CourseController::class);
